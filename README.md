@@ -107,8 +107,3 @@ These challenges were resolved using feature scaling within Pipelines and struct
 ## Conclusion
 
 This project demonstrates an end-to-end machine learning pipeline for diabetes prediction, highlighting the importance of proper preprocessing, leakage-free training, and systematic evaluation. The approach ensures reliable and interpretable results suitable for academic and real-world healthcare applications.
-
-## Contributors
-Anushi Pumbhadiya (github.com/AnushiPumbhadiya08)
-
-Arjun Parikh (github.com/ArjunParikh1404)
